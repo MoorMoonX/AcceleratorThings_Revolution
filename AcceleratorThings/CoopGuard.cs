@@ -9,7 +9,7 @@ namespace AcceleratorThings
     // offline behaviour (not in session, no SDK players), so single-player is unchanged.
     internal static class CoopGuard
     {
-        private const string ModName = "Accelerator Things";
+        private const string ModName = "AcceleratorThings Revolution";
         private static bool registered;
         private static bool subscribed;
 

@@ -4,17 +4,27 @@
     <TargetFramework>net6.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>disable</Nullable>
-    <Version>1.6.1</Version>
+    <Version>1.7.0</Version>
+    <Authors>MoorMoonX, originally by Lionmeow</Authors>
+    <Company>MoorMoonX, originally by Lionmeow</Company>
+    <Product>AcceleratorThings Revolution</Product>
+    <Copyright>Original work by Lionmeow; modifications (C) 2026 MoorMoonX. GPL-3.0.</Copyright>
   </PropertyGroup>
 
   <ItemGroup>
     <None Remove="accelthings" />
     <None Remove="Lang\*.json" />
+    <None Remove="button_a.atm" />
+    <None Remove="sideport_insert.atm" />
+    <None Remove="upccelerator_angle.atm" />
   </ItemGroup>
 
   <ItemGroup>
     <EmbeddedResource Include="accelthings" />
     <EmbeddedResource Include="Lang\*.json" />
+    <EmbeddedResource Include="button_a.atm" />
+    <EmbeddedResource Include="sideport_insert.atm" />
+    <EmbeddedResource Include="upccelerator_angle.atm" />
   </ItemGroup>
 
   <ItemGroup>
@@ -104,6 +114,9 @@
     </Reference>
     <Reference Include="Il2CppXGamingRuntime">
       <HintPath>$(GameDir)\MelonLoader\Il2CppAssemblies\Il2CppXGamingRuntime.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.InputSystem">
+      <HintPath>$(GameDir)\MelonLoader\Il2CppAssemblies\Unity.InputSystem.dll</HintPath>
     </Reference>
     <Reference Include="Il2Cpp__Generated">
       <HintPath>$(GameDir)\MelonLoader\Il2CppAssemblies\Il2Cpp__Generated.dll</HintPath>
