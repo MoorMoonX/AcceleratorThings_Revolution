@@ -3,10 +3,10 @@
   "m.gadget.desc.vaccelerator": "이 고리는 지나가는 모든 물체에 속도 향상을 줄 뿐만 아니라 진공 흐름을 투사해 현실의 뒤틀림을 두 배로 만든다.",
   "m.gadget.name.triaccelerator": "삼방향 가속기",
   "m.gadget.desc.triaccelerator": "세 개의 고리가 협력해 두 개의 별개 방향으로 물체를 고르게 가속한다. 고리들이 서로 싸우는 걸 봤다는 사람들도 있지만, 자아의식이 싹트지 않도록 꾸준한 노력을 기울여 왔다.",
-  "m.gadget.name.upccelerator": "상승 가속기",
-  "m.gadget.desc.upccelerator": "이 가속기는 통과하는 모든 물체의 기분과 위치를 모두 끌어올린다. 참으로 고무적이다.",
+  "m.gadget.name.upccelerator": "쏘아올리기 가속기",
+  "m.gadget.desc.upccelerator": "이 가속기는 통과하는 모든 물체의 기분과 위치를 모두 끌어올린다. 참으로 고무적이다. 버튼으로 발사 각도를 조절할 수 있으니, 얼마나 고무적일지는 직접 정해 보자.",
   "m.gadget.name.accelefilter": "필터 가속기",
   "m.gadget.desc.accelefilter": "세심하게 보정된 이 고리는 원하는 아이템만 다른 모든 것과 별도로 가속한다. 복잡한 보관 시스템을 만들고 싶거나, 그저 당근에 완전히 빠져 있다면 유용하다.",
   "m.gadget.name.bigccelerator": "대형 가속기",
-  "m.gadget.desc.bigccelerator": "이 거대한 고리는 그 무엇이든 고속으로 가속해 준다. 심지어 당신 자신조차도. 부작용에는 우주로 발사되는 것이 포함될 수 있다."
+  "m.gadget.desc.bigccelerator": "고리들을 일렬로 놓으면 고리마다 속도가 두 배가 된다. 당신 자신도 마찬가지다. 한계는 어디일까? 우리 테스터들은 아직 착륙하지 못했으니 도무지 알 수 없다. 사용하기 전에 앞에 울타리나 이웃, 절벽이 없는지 확인하고, 지금은 저녁 식사와 작별 인사를 해 두자. 맵 밖으로 날아가는 것은 지극히 정상이다."
 }

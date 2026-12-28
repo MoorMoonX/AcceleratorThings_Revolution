@@ -1,5 +1,6 @@
 // LycoreiaClient.cs - drop-in client for the Lycoreia co-op API (API v1).
-// SPDX-License-Identifier: MIT  (this file only; see sdk/LICENSE. Lycoreia itself is under its own license.)
+// SPDX-License-Identifier: MIT  (this file only; see LycoreiaClient.LICENSE.txt. Lycoreia itself is under its own license.)
+// Copyright (c) 2026 Rylaix and Kum1te
 //
 // Copy this file into your mod. It finds Lycoreia at runtime with ONE reflection lookup (type "Lycoreia.Api.LycoreiaApi" in the
 // assembly "Lycoreia") and does nothing when Lycoreia is not installed: Role is Offline, CheatsAllowed is true, PublishSpawn returns
